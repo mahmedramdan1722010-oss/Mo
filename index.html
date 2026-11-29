@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ar" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='26' fill='%23070707'/%3E%3Ccircle cx='32' cy='32' r='24' fill='none' stroke='%23FF4D5A' stroke-width='3'/%3E%3Ctext x='32' y='42' font-family='Arial' font-size='28' font-weight='bold' fill='%23FF4D5A' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#070707" />
+    <meta name="description" content="MOHAMED RAMADAN — Creative Designer & Web Developer. Premium 3D interactive portfolio." />
+    <title>MOHAMED RAMADAN — Creative Designer & Web Developer</title>
+    <style>
+      /* pre-paint theme flash guard */
+      html{background:#070707}
+      html[data-theme="light"]{background:#f6f6f7}
+    </style>
+    <script>
+      try{var t=localStorage.getItem('mr-theme');if(t==='light'||t==='dark'){document.documentElement.dataset.theme=t;}}catch(e){}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
