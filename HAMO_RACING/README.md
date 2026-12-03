@@ -103,7 +103,7 @@ this exact project state:
 
 | Check | Result |
 |---|---|
-| `tests/validate_project.py` | **231 checks, 0 errors** |
+| `tests/validate_project.py` | **241 checks, 0 errors** |
 | `tests/test_runner.tscn` | **99 checks, 0 failures** |
 | `tests/playtest.tscn` | **20 checks, 0 failures** |
 | `tests/integration_test.tscn` | **27 checks, 0 failures** |

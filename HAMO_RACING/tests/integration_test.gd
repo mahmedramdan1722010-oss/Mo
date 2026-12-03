@@ -146,6 +146,12 @@ func _test_championship_points() -> void:
 	check(int(cup.get("race_index", 0)) == 1, "Championship advances to the next round")
 
 func _test_upgrade_and_purchase() -> void:
+	# Make the run independent of any save left behind by an earlier run.
+	GameState.data["owned_cars"]["hamo_gt"]["upgrades"]["engine"] = 0
+	GameState.data["owned_cars"]["crimson_s"] = {"owned": false, "paint": "d9081c", "wheel": 0, "upgrades": UpgradeCatalog.default_levels()}
+	if GameState.data["selected_car"] == "crimson_s":
+		GameState.data["selected_car"] = "hamo_gt"
+	GameState.data["profile"]["level"] = maxi(int(GameState.data["profile"]["level"]), 5)
 	GameState.data["profile"]["coins"] = 500000
 	GameState.add_coins(0)
 	var stock := GameState.effective_stats("hamo_gt")
