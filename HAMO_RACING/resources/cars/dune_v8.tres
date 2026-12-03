@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="CarData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/cars/car_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "dune_v8"
+display_name = "DUNE V8"
+category = "Muscle"
+description = "A wide-body desert muscle car with brutal acceleration and a playful rear end."
+price = 22000
+unlock_level = 4
+horsepower = 620
+max_speed_kmh = 310.0
+acceleration = 9.4
+braking = 7.8
+handling = 7.2
+stability = 7.4
+mass_kg = 1710.0
+drag = 0.38
+engine_pitch = 0.72
+paint_color = Color(0.72, 0.36, 0.11, 1)
+secondary_color = Color(0.12, 0.07, 0.035, 1)
+body_style = "muscle"
+model_scale = 1.09

@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="CarData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/cars/car_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "mirage_x"
+display_name = "MIRAGE X"
+category = "Hypercar"
+description = "An original long-tail hypercar combining extreme speed with active-aero-inspired stability."
+price = 28000
+unlock_level = 4
+horsepower = 820
+max_speed_kmh = 345.0
+acceleration = 10.2
+braking = 9.4
+handling = 8.8
+stability = 8.8
+mass_kg = 1420.0
+drag = 0.28
+engine_pitch = 1.34
+paint_color = Color(0.12, 0.8, 0.72, 1)
+secondary_color = Color(0.015, 0.03, 0.035, 1)
+body_style = "hyper"
+model_scale = 1.04

@@ -1,5 +1,9 @@
 # MOHAMED RAMADAN — Premium 3D Interactive Portfolio
 
+> **★ HAMO RACING ★** is now included as a separate Godot 4 project in [`HAMO_RACING/`](HAMO_RACING/).
+> Open `HAMO_RACING/project.godot` in Godot 4.3+ to run the offline 3D racing game.
+> The web portfolio below remains independent and unchanged in purpose.
+
 فاخر · تفاعلي · ثلاثي الأبعاد — React + TypeScript + Vite + Three.js/WebGL2/GLSL + Node.js backend.
 
 ## Run

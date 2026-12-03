@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="TrackData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/tracks/track_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "mountain_pass"
+display_name = "MOUNTAIN PASS"
+description = "A narrow, technical mountain circuit with elevation changes, hairpins and falling-rock country."
+environment = "mountain"
+control_points = PackedVector3Array(-108, 0, 405, -54, 0, 466, 0, 0, 446, 14, 0, 310, 94, 0, 243, 148, 0, 148, 128, 0, 40, 54, 0, -20, -34, 0, -14, -94, 0, 61, -128, 0, 148, -94, 0, 236, -155, 0, 324)
+road_width = 11.5
+default_laps = 3
+checkpoints = 10
+difficulty = 3
+unlock_level = 2
+closed = true
+elevation_amplitude = 5.0
+elevation_frequency = 0.009
+author_time = 82.0

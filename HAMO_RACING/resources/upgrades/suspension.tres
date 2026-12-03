@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="UpgradeData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/upgrades/upgrade_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "suspension"
+display_name = "SUSPENSION"
+description = "Tuned springs, dampers and anti-roll geometry."
+base_cost = 600
+cost_growth = 1.48
+max_level = 5
+effect_summary = "+6% stability and body control per level"

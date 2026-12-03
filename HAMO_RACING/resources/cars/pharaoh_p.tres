@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="CarData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/cars/car_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "pharaoh_p"
+display_name = "PHARAOH P"
+category = "Racing"
+description = "A purpose-built prototype racer with huge downforce, rapid response and minimal comfort."
+price = 35000
+unlock_level = 5
+horsepower = 760
+max_speed_kmh = 338.0
+acceleration = 10.5
+braking = 9.8
+handling = 9.5
+stability = 9.0
+mass_kg = 1180.0
+drag = 0.3
+engine_pitch = 1.42
+paint_color = Color(0.95, 0.72, 0.08, 1)
+secondary_color = Color(0.03, 0.03, 0.035, 1)
+body_style = "prototype"
+model_scale = 1.03

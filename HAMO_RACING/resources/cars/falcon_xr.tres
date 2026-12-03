@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="CarData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/cars/car_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "falcon_xr"
+display_name = "FALCON XR"
+category = "Performance"
+description = "A dual-purpose performance machine with stable braking and confident all-round pace."
+price = 18000
+unlock_level = 3
+horsepower = 510
+max_speed_kmh = 305.0
+acceleration = 9.1
+braking = 8.8
+handling = 8.3
+stability = 8.5
+mass_kg = 1450.0
+drag = 0.32
+engine_pitch = 1.08
+paint_color = Color(0.48, 0.52, 0.58, 1)
+secondary_color = Color(0.025, 0.03, 0.04, 1)
+body_style = "coupe"
+model_scale = 1.04

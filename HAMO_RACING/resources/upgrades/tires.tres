@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="UpgradeData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/upgrades/upgrade_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "tires"
+display_name = "TIRES"
+description = "Softer compounds and a wider contact patch."
+base_cost = 700
+cost_growth = 1.52
+max_level = 5
+effect_summary = "+5% mechanical grip per level"

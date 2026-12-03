@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="CarData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/cars/car_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "crimson_s"
+display_name = "CRIMSON S"
+category = "Supercar"
+description = "A mid-engine-inspired original supercar with strong brakes and precise high-speed steering."
+price = 12000
+unlock_level = 2
+horsepower = 560
+max_speed_kmh = 315.0
+acceleration = 9.0
+braking = 9.0
+handling = 8.5
+stability = 8.0
+mass_kg = 1390.0
+drag = 0.31
+engine_pitch = 1.2
+paint_color = Color(0.65, 0.015, 0.09, 1)
+secondary_color = Color(0.02, 0.02, 0.025, 1)
+body_style = "hyper"
+model_scale = 1.02

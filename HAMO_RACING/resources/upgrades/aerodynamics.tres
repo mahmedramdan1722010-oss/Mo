@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="UpgradeData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/upgrades/upgrade_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "aerodynamics"
+display_name = "AERODYNAMICS"
+description = "Functional splitters, diffusers and adjustable rear wing."
+base_cost = 850
+cost_growth = 1.53
+max_level = 5
+effect_summary = "+4% high-speed stability and cornering per level"

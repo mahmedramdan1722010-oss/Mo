@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="CarData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/cars/car_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "sand_fox"
+display_name = "SAND FOX"
+category = "Performance"
+description = "A lightweight all-round performance car with quick responses and a high-revving character."
+price = 6500
+unlock_level = 1
+horsepower = 380
+max_speed_kmh = 278.0
+acceleration = 7.9
+braking = 8.3
+handling = 8.0
+stability = 7.2
+mass_kg = 1240.0
+drag = 0.33
+engine_pitch = 1.12
+paint_color = Color(0.92, 0.58, 0.08, 1)
+secondary_color = Color(0.08, 0.065, 0.04, 1)
+body_style = "roadster"
+model_scale = 0.97

@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="CarData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/cars/car_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "apex_one"
+display_name = "APEX ONE"
+category = "Hypercar"
+description = "The flagship HAMO hypercar. Extreme acceleration, 372 km/h potential and uncompromising aero."
+price = 45000
+unlock_level = 6
+horsepower = 1050
+max_speed_kmh = 372.0
+acceleration = 11.3
+braking = 9.7
+handling = 9.2
+stability = 9.2
+mass_kg = 1360.0
+drag = 0.26
+engine_pitch = 1.48
+paint_color = Color(0.04, 0.04, 0.05, 1)
+secondary_color = Color(0.9, 0.015, 0.04, 1)
+body_style = "hyper"
+model_scale = 1.06

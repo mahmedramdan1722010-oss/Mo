@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="TrackData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/tracks/track_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "city_gp"
+display_name = "CITY GRAND PRIX"
+description = "Wide downtown streets, fast sweepers, a technical final sector and a neon-lit harbor straight."
+environment = "city"
+control_points = PackedVector3Array(-190, 0, 270, -140, 0, 340, -90, 0, 400, -40, 0, 430, 0, 0, 380, 0, 0, 240, 15, 0, 140, 75, 0, 60, 165, 0, 40, 235, 0, -20, 245, 0, -120, 195, 0, -200, 105, 0, -235, 15, 0, -215, -55, 0, -170, -90, 0, -85, -145, 0, -15, -225, 0, 15, -275, 0, 95, -245, 0, 185)
+road_width = 15.0
+default_laps = 3
+checkpoints = 12
+difficulty = 2
+unlock_level = 1
+closed = true
+elevation_amplitude = 0.0
+elevation_frequency = 0.008
+author_time = 72.0

@@ -8,3 +8,10 @@ server/data
 .DS_Store
 npm-debug.log*
 *.tsbuildinfo
+HAMO_RACING/.godot/
+HAMO_RACING/export/windows/*
+HAMO_RACING/export/linux/*
+HAMO_RACING/export/macos/*
+HAMO_RACING/export/android/*
+HAMO_RACING/export/ios/*
+!HAMO_RACING/export/README.md

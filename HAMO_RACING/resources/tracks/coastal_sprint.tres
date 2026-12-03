@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="TrackData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/tracks/track_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "coastal_sprint"
+display_name = "COASTAL SPRINT"
+description = "A point-to-point blast along the coast. One stage, one chance and no return lap."
+environment = "highway"
+control_points = PackedVector3Array(0, 0, 220, 20, 0, 120, 60, 0, 40, 80, 0, -60, 140, 0, -120, 200, 0, -170, 250, 0, -240, 205, 0, -310, 150, 0, -320, 95, 0, -380, 50, 0, -470)
+road_width = 17.0
+default_laps = 1
+checkpoints = 7
+difficulty = 2
+unlock_level = 2
+closed = false
+elevation_amplitude = 0.8
+elevation_frequency = 0.007
+author_time = 54.0
